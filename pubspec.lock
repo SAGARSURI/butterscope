@@ -13,10 +13,10 @@ packages:
     dependency: transitive
     description:
       name: analytica
-      sha256: e4ffe0792f2b2701cddc36a5b589ae3e8e42c5863611c1ca3c5d06839347766e
+      sha256: "3c254ca32e21a69d95040d2b023b1736230bec3c4bf328c5fb9241deeba98494"
       url: "https://pub.dev"
     source: hosted
-    version: "0.1.4"
+    version: "0.1.5"
   analyzer:
     dependency: transitive
     description:
@@ -117,10 +117,10 @@ packages:
     dependency: "direct dev"
     description:
       name: cognitive_complexity
-      sha256: "4e7b8c32ade88d0d480b6edc1db294015616effaefb18771e61dbf7b649fac50"
+      sha256: "92d153e292ed7eef62fa1daca92fea68d28c5eeaa85b9f6a37d7b6cde8c51810"
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.5"
+    version: "2.1.0"
   collection:
     dependency: transitive
     description:
@@ -290,6 +290,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.0.2"
+  listen:
+    dependency: transitive
+    description:
+      name: listen
+      sha256: "47501a08016a43fcad79252439d723f50f14f88fa7bfd8a177e0a417e5c9e1f2"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.1"
   matcher:
     dependency: transitive
     description:
@@ -475,10 +483,10 @@ packages:
     dependency: transitive
     description:
       name: test_api
-      sha256: "2a122cbe059f8b610d3a5415f42e255b6c17b1f21eee1d960f31080237fb4f11"
+      sha256: "0a10344e901e5b2e63819567951cb6a06673ed6b84f40462188ff5a0c41f371f"
       url: "https://pub.dev"
     source: hosted
-    version: "0.7.12"
+    version: "0.7.14"
   typed_data:
     dependency: transitive
     description:
